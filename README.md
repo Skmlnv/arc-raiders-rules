@@ -1,6 +1,6 @@
 # ARC Raiders Voice Chat — Mihomo / Clash Meta Rulesets (.mrs)
 
-Набор правил (`.mrs`) для ядра **Mihomo** (Clash Meta), позволяющий пускать через прокси **только голосовой чат ARC Raiders** (Epic Online Services), оставляя саму игру на прямом соединении (`DIRECT`) с минимальным пингом.
+Набор правил (`.mrs`) для ядра **Mihomo** (Clash Meta), позволяющий пускать через прокси **только голосовой чат ARC Raiders** (Epic Online Services), оставляя саму игру на прямом соединении (`DIRECT`).
 
 <img width="521" height="205" alt="Снимок экрана — 2026-12-18 в 16 39 35" src="https://github.com/user-attachments/assets/6b3fa972-0e27-4121-ab76-ca6e88bd63c2" />
 
