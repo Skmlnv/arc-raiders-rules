@@ -42,7 +42,7 @@ proxy-groups:
 ```yaml
 rules:
   - AND,((SRC-IP-CIDR,IP_КОНСОЛИ/32),(OR,((RULE-SET,arc-voice@domain),(RULE-SET,arc-voice@ipcidr,no-resolve)))),ARC Raiders 🎙️
-  - SRC-IP-CIDR,IP_КОНСОЛИ/32,DIRECT
+  - SRC-IP-CIDR,IP_КОНСОЛИ/32,DIRECT # Добавляйте строку, если нужно весь остальной трафик этого устройства пустить в DIRECT
 ```
 
 *(Замените `IP_КОНСОЛИ/32` на статический IP вашей консоли с маской `/32`.)*
